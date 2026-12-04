@@ -92,14 +92,14 @@ Software proprietario come Vivado **non** è incluso (non è ridistribuibile). A
 ## Testato su
 
 <!-- TODO: aggiungere i dispositivi su cui hai provato PoliOS -->
-Dispositivo: _Thinkpad T14 Gen 1 20S1 con macOS Sonoma 14.7.1_ · Le prestazioni possono variare.
+Dispositivo: _Thinkpad T14 Gen 1 20S1 con macOS Sequoia 15.7.7_ · Le prestazioni possono variare.
 
 | Ambiente | Live | Installazione | Strumenti VM | Note |
 |---|---|---|---|---|
-| *VirtualBox* | Funziona | Funziona | Funziona* |* *Drag&Drop potrebbe non funzionare* |
-| *VMware* | Funziona | Funziona | Funziona | *Testato su VMWare Fusion 26H2u1 per macOS* |
-| *UTM (Apple Silicon)* | | | | |
-| *Bare metal* | Funziona | Funziona* | - | * *l'installer potrebbe essere lento: dipende dall'hardware* |
+| *VirtualBox* | Funzionante | Funzionante | Funzionante* |* *alcune funzioni di condivisione come Drag&Drop potrebbero non funzionare, specialmente con Windows come sistema host* |
+| *VMware* | Funzionante | Funzionante | Funzionante | *Testato su VMWare Fusion* |
+| *UTM (Apple Silicon)* | Fuzionante | Funzionante | NON Funzionante | *Spaventosamente lento anche su M4; non consigliato* |
+| *Bare metal* | Funzionante | Funzionante* | - | * *l'installer potrebbe essere lento: dipende dall'hardware* |
 
 ## Download e installazione
 
@@ -232,13 +232,13 @@ Proprietary software such as Vivado is **not** included (it can't be redistribut
 ## Tested on
 
 <!-- TODO: fill in with the devices you tried PoliOS on -->
-Device: ThinkPad T14 Gen 1 running macOS Sonoma 14.7.1 · YMMV.
+Device: _ThinkPad T14 Gen 1 20S1 running macOS Sequoia 15.7.7_ · YMMV.
 
 | Environment | Live | Install | VM tools | Notes |
 |---|---|---|---|---|
-| *VirtualBox* | Works | Works | Works* | * *Drag&Drop may not work* |
-| *VMware* | Works | Works | Works | *tested on VMWare Fusion 26H2u1 for macOS* |
-| *UTM (Apple Silicon)* | | | | |
+| *VirtualBox* | Working | Working | Working* | * *sharing features such as Drag&Drop may not work, especially with Windows as host* |
+| *VMware* | Working | Working | Working | *tested on VMWare Fusion 26H2u1* |
+| *UTM (Apple Silicon)* | Working | Working | NOT Working | *Very slow on M4, not recommended* |
 | *Bare metal* | Works* | Works | - | * *installer may be slow depending on your hardware configuration* |
 
 ## Download and install
